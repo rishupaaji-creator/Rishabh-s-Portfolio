@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishabh Sharma - Digital Marketing Expert</title>
+    <style>
+        :root {
+            --sf-pro: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+            --apple-white: #fafafc;
+            --apple-black: #1d1d1f;
+            --apple-gray: #86868b;
+            --apple-blue: #0071e3;
+            --apple-card: rgba(255, 255, 255, 0.8);
+            --glass-bg: rgba(255, 255, 255, 0.72);
+            --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.08);
+            --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.12);
+            --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--sf-pro);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: var(--apple-black);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.9) 0%, rgba(118, 75, 162, 0.9) 100%);
+        }
+
+        .hero-content {
+            z-index: 2;
+            max-width: 900px;
+        }
+
+        .hero h1 {
+            font-size: clamp(48px, 8vw, 96px);
+            font-weight: 700;
+            color: white;
+            margin-bottom: 20px;
+            letter-spacing: -2px;
+            line-height: 1.1;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-subtitle {
+            font-size: clamp(20px, 3vw, 28px);
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .hero-description {
+            font-size: clamp(16px, 2vw, 20px);
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 40px;
+            line-height: 1.6;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .stats-row {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: white;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 5px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 16px 40px;
+            background: white;
+            color: var(--apple-blue);
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        /* Section Headers */
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: clamp(36px, 5vw, 56px);
+            font-weight: 700;
+            color: white;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .section-subtitle {
+            font-size: clamp(16px, 2vw, 20px);
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 80px;
+        }
+
+        .skill-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: var(--shadow-md);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            background: rgba(255, 255, 255, 0.85);
+        }
+
+        .skill-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .skill-title {
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--apple-black);
+            margin-bottom: 12px;
+        }
+
+        .skill-description {
+            font-size: 15px;
+            color: var(--apple-gray);
+            line-height: 1.6;
+        }
+
+        /* Experience Section */
+        .experience-section {
+            background: white;
+            border-radius: 30px;
+            padding: 60px 40px;
+            margin-bottom: 80px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 40px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(180deg, var(--apple-blue), #667eea);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 50px;
+            padding-left: 30px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -46px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: var(--apple-blue);
+            box-shadow: 0 0 0 4px white, 0 0 0 8px rgba(0, 113, 227, 0.2);
+        }
+
+        .company-logo {
+            width: 80px;
+            height: 80px;
+            background: #f5f5f7;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin-bottom: 15px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .job-title {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--apple-black);
+            margin-bottom: 8px;
+        }
+
+        .company-name {
+            font-size: 18px;
+            color: var(--apple-blue);
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .job-duration {
+            font-size: 14px;
+            color: var(--apple-gray);
+            margin-bottom: 15px;
+        }
+
+        .job-achievements {
+            list-style: none;
+            padding: 0;
+        }
+
+        .job-achievements li {
+            padding-left: 25px;
+            margin-bottom: 10px;
+            position: relative;
+            font-size: 15px;
+            color: #424245;
+            line-height: 1.6;
+        }
+
+        .job-achievements li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--apple-blue);
+            font-weight: bold;
+        }
+
+        /* Client Logos */
+        .clients-section {
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .client-logos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .client-logo {
+            width: 140px;
+            height: 80px;
+            background: white;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--apple-gray);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .client-logo:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Tools Section */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .tool-item {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+        }
+
+        .tool-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .tool-name {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--apple-black);
+            margin-top: 10px;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: white;
+            border-radius: 30px;
+            padding: 60px 40px;
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 18px;
+            color: var(--apple-black);
+        }
+
+        .contact-item a {
+            color: var(--apple-blue);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-item a:hover {
+            color: #0077ed;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .stats-row {
+                gap: 20px;
+            }
+            
+            .skill-card {
+                padding: 25px;
+            }
+            
+            .experience-section, .contact-section {
+                padding: 40px 25px;
+            }
+            
+            .timeline {
+                padding-left: 25px;
+            }
+            
+            .timeline-item {
+                padding-left: 20px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        /* Scroll indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            40% {
+                transform: translateX(-50%) translateY(-15px);
+            }
+            60% {
+                transform: translateX(-50%) translateY(-7px);
+            }
+        }
+
+        .scroll-arrow {
+            width: 30px;
+            height: 30px;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content fade-in">
+            <h1>Rishabh Sharma</h1>
+            <p class="hero-subtitle">Social Media Marketing Expert</p>
+            <p class="hero-description">Transforming brands through strategic digital marketing, AI-powered campaigns, and data-driven social media strategies that deliver measurable results.</p>
+            
+            <div class="stats-row">
+                <div class="stat-item">
+                    <span class="stat-number">6+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">45%</span>
+                    <span class="stat-label">Lead Growth</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Major Brands</span>
+                </div>
+            </div>
+            
+            <a href="#contact" class="cta-button">Let's Work Together</a>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Expertise That Drives Results</h2>
+            <p class="section-subtitle">Comprehensive digital marketing skills refined through years of hands-on experience with leading brands</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <span class="skill-icon">📱</span>
+                <h3 class="skill-title">Social Media Management</h3>
+                <p class="skill-description">Platform-specific content strategies for Instagram, LinkedIn, Facebook, Twitter, and YouTube that boost engagement and follower growth for B2B and B2C brands.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">📊</span>
+                <h3 class="skill-title">Facebook Ads Mastery</h3>
+                <p class="skill-description">Design, execute, and optimize high-converting Facebook Ad campaigns achieving strong ROI and lower cost-per-acquisition through advanced targeting and creative strategies.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">🔍</span>
+                <h3 class="skill-title">SEO & Content Strategy</h3>
+                <p class="skill-description">Comprehensive SEO strategies driving organic traffic growth, improved rankings, and lead generation through keyword research, on-page optimization, and high-quality content.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">🎯</span>
+                <h3 class="skill-title">Lead Generation</h3>
+                <p class="skill-description">Proven track record of generating high-quality leads through targeted campaigns, boosting organic lead generation by 45% using content marketing and SEO initiatives.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">📈</span>
+                <h3 class="skill-title">Campaign Analytics</h3>
+                <p class="skill-description">Real-time marketing dashboards and detailed KPI reporting to measure performance, optimize strategies, and ensure data-driven decision making.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">🤖</span>
+                <h3 class="skill-title">AI-Powered Marketing</h3>
+                <p class="skill-description">Leverage cutting-edge AI tools for predictive analytics, personalized content delivery, and marketing automation to maximize campaign efficiency.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">✍️</span>
+                <h3 class="skill-title">Content Creation</h3>
+                <p class="skill-description">Engaging content across formats - blogs, videos, Reels, YouTube Shorts - aligned with brand goals and optimized for each platform's unique audience.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">💬</span>
+                <h3 class="skill-title">CRM Automation</h3>
+                <p class="skill-description">Streamline lead nurturing with WATI, Pabbly, and Interakt platforms, improving response times, customer retention, and conversion rates.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">🛡️</span>
+                <h3 class="skill-title">Online Reputation Management</h3>
+                <p class="skill-description">3 years of expertise monitoring brand mentions, handling crisis situations, and maintaining positive online presence across multiple platforms.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">🎨</span>
+                <h3 class="skill-title">Graphic Design</h3>
+                <p class="skill-description">Create visually stunning graphics using Canva for social media posts, ads, and promotional materials that align with brand guidelines and capture attention.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">📧</span>
+                <h3 class="skill-title">Email Marketing</h3>
+                <p class="skill-description">Craft and execute targeted email campaigns that nurture leads, engage customers, and drive conversions with personalized messaging strategies.</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">🎥</span>
+                <h3 class="skill-title">Video Marketing</h3>
+                <p class="skill-description">YouTube marketing expertise with hands-on experience managing channels, creating video content, and participating in YouTube Fan Fest Delhi.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Experience Section -->
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title" style="color: var(--apple-black);">Professional Journey</h2>
+            <p class="section-subtitle" style="color: var(--apple-gray);">Delivering exceptional results for leading brands across education, consulting, and technology sectors</p>
+        </div>
+
+        <div class="experience-section">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="company-logo">🌐</div>
+                    <h3 class="job-title">Digital Marketing Manager</h3>
+                    <p class="company-name">Lakhera Global Services</p>
+                    <p class="job-duration">Nov 2024 - Present</p>
+                    <ul class="job-achievements">
+                        <li>Led comprehensive digital marketing strategies for education sector achieving measurable growth in lead generation</li>
+                        <li>Created SEO-driven content significantly improving organic rankings and driving quality inbound traffic</li>
+                        <li>Developed platform-specific strategies for Instagram, LinkedIn, YouTube, and Twitter boosting B2B engagement</li>
+                        <li>Designed and optimized high-converting Facebook Ad campaigns achieving strong ROI and lower CPA</li>
+                        <li>Streamlined lead nurturing with WATI, Pabbly, and Interakt improving response times and retention</li>
+                        <li>Coordinated cross-functional teams across content, design, SEO, and automation</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="company-logo">💤</div>
+                    <h3 class="job-title">SEO & Lead Generation Consultant</h3>
+                    <p class="company-name">Sleepy Classes</p>
+                    <p class="job-duration">June 2024 - March 2025</p>
+                    <ul class="job-achievements">
+                        <li>Executed comprehensive SEO strategy improving website traffic, keyword rankings, and organic lead flow</li>
+                        <li>Boosted organic lead generation by 45% within project timeline through targeted content initiatives</li>
+                        <li>Conducted website audits improving site speed, mobile responsiveness, and technical SEO structure</li>
+                        <li>Set up monthly SEO reports tracking traffic growth, bounce rates, conversion rates, and CTR improvements</li>
+                        <li>Optimized blogs, landing pages, and resources aligning with target audience search intent</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="company-logo">⚖️</div>
+                    <h3 class="job-title">Digital Marketing Manager</h3>
+                    <p class="company-name">CLAT Possible</p>
+                    <p class="job-duration">2023 - 2024</p>
+                    <ul class="job-achievements">
+                        <li>Spearheaded comprehensive SEO strategies significantly improving organic traffic and search rankings</li>
+                        <li>Managed social media platforms driving engagement and growing online community across Facebook, Twitter, LinkedIn, Instagram</li>
+                        <li>Developed and executed targeted digital marketing campaigns generating high-quality leads</li>
+                        <li>Utilized Canva to design visually appealing graphics consistent with brand guidelines</li>
+                        <li>Maintained and enhanced brand's online reputation through proactive monitoring and engagement</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="company-logo">📚</div>
+                    <h3 class="job-title">Marketing & IT Head</h3>
+                    <p class="company-name">Dronacharya IAS</p>
+                    <p class="job-duration">2022 - 2023</p>
+                    <ul class="job-achievements">
+                        <li>Developed and implemented comprehensive marketing plans promoting brand and increasing visibility</li>
+                        <li>Managed social media presence across Facebook, Instagram, LinkedIn, and Twitter</li>
+                        <li>Identified new business opportunities and partnerships expanding institution's reach</li>
+                        <li>Conducted market research and competitor analysis resulting in increased enrollment and revenue</li>
+                        <li>Oversaw IT infrastructure maintenance supporting seamless business operations</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="company-logo">🎓</div>
+                    <h3 class="job-title">Creative Content & YouTube Head</h3>
+                    <p class="company-name">Canam Consultants</p>
+                    <p class="job-duration">2021 - 2022</p>
+                    <ul class="job-achievements">
+                        <li>Led creation of engaging SEO-driven content improving website rankings and organic traffic</li>
+                        <li>Managed and grew company's YouTube channel with educational videos and client testimonials</li>
+                        <li>Spearheaded Instagram Reels ideation and creation increasing brand visibility on social media</li>
+                        <li>Implemented SEO strategies across all content to boost search engine rankings</li>
+                        <li>Conducted keyword research and optimized video titles, descriptions, and tags</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="company-logo">💻</div>
+                    <h3 class="job-title">ORM Specialist</h3>
+                    <p class="company-name">Mark Software Systems + Big Berry Media</p>
+                    <p class="job-duration">2018 - 2021</p>
+                    <ul class="job-achievements">
+                        <li>Managed online reputation for US-based clients monitoring brand mentions and handling crises</li>
+                        <li>Implemented effective content strategies enhancing brand perception and customer trust</li>
+                        <li>Optimized social media profiles and content driving organic growth on LinkedIn, Twitter, Facebook</li>
+                        <li>Developed proactive monitoring systems for early crisis detection and response</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Clients Section -->
+    <div class="container clients-section">
+        <div class="section-header">
+            <h2 class="section-title">Trusted by Leading Brands</h2>
+            <p class="section-subtitle">Delivered exceptional results for diverse clients across education, consulting, and technology sectors</p>
+        </div>
+
+        <div class="client-logos">
+            <div class="client-logo">Lakhera Global Services</div>
+            <div class="client-logo">Sleepy Classes</div>
+            <div class="client-logo">CLAT Possible</div>
+            <div class="client-logo">Dronacharya IAS</div>
+            <div class="client-logo">Canam Consultants</div>
+            <div class="client-logo">Mark Software Systems</div>
+            <div class="client-logo">Big Berry Media</div>
+        </div>
+    </div>
+
+    <!-- Tools Section -->
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Tools & Technologies</h2>
+            <p class="section-subtitle">Proficient in industry-leading platforms and cutting-edge AI tools</p>
+        </div>
+
+        <div class="tools-grid">
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">🎨</span>
+                <p class="tool-name">Canva</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">📊</span>
+                <p class="tool-name">SEMrush</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">🔍</span>
+                <p class="tool-name">Google Keyword Planner</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">📝</span>
+                <p class="tool-name">WordPress</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">💬</span>
+                <p class="tool-name">WATI</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">🔗</span>
+                <p class="tool-name">Interakt</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">⚡</span>
+                <p class="tool-name">Pabbly</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">🤖</span>
+                <p class="tool-name">ChatGPT Plus</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">✍️</span>
+                <p class="tool-name">Bramework</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">📈</span>
+                <p class="tool-name">Ubersuggest</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">📱</span>
+                <p class="tool-name">Meta Business Suite</p>
+            </div>
+            <div class="tool-item">
+                <span class="skill-icon" style="font-size: 32px;">🎯</span>
+                <p class="tool-name">Google Ads</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="container">
+        <div class="contact-section" id="contact">
+            <h2 class="section-title" style="color: var(--apple-black); font-size: 42px;">Let's Create Something Amazing</h2>
+            <p class="section-subtitle" style="color: var(--apple-gray); margin-bottom: 30px;">Ready to elevate your brand's social media presence? Let's discuss how I can help drive results for your business.</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <a href="mailto:rishu.hyneon@gmail.com">rishu.hyneon@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <a href="tel:+917888520828">+91-78885-20828</a>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>Mohali, Punjab</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Rishabh Sharma. Crafted with precision and passion.</p>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeInUp 0.8s ease forwards';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.skill-card, .timeline-item, .client-logo, .tool-item').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
